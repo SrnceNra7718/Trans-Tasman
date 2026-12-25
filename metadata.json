@@ -1,0 +1,6 @@
+{
+  "name": "Trans-Tasman Corridor - 3D Visa & Migration Globe",
+  "description": "Interactive 3D Southern Hemisphere globe visualizing Australia and New Zealand migration pathways, Melbourne anchor beacon, and dual-nation visa streams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
